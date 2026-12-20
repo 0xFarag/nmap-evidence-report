@@ -1,1 +1,87 @@
-
+{
+  "hosts": [
+    {
+      "addresses": [
+        "192.0.2.11"
+      ],
+      "ports": [
+        {
+          "port": 22,
+          "protocol": "tcp",
+          "service": {
+            "conf": "3",
+            "extrainfo": "",
+            "method": "table",
+            "name": "ssh",
+            "product": "",
+            "version": ""
+          },
+          "state": "open"
+        },
+        {
+          "port": 80,
+          "protocol": "tcp",
+          "service": {
+            "conf": "3",
+            "extrainfo": "",
+            "method": "table",
+            "name": "http",
+            "product": "",
+            "version": ""
+          },
+          "state": "closed"
+        },
+        {
+          "port": 443,
+          "protocol": "tcp",
+          "service": {
+            "conf": "10",
+            "extrainfo": "",
+            "method": "probed",
+            "name": "https",
+            "product": "Example Web Server",
+            "version": "1.0"
+          },
+          "state": "open"
+        }
+      ],
+      "status": "up"
+    },
+    {
+      "addresses": [
+        "192.0.2.12"
+      ],
+      "ports": [
+        {
+          "port": 53,
+          "protocol": "udp",
+          "service": {
+            "conf": "3",
+            "extrainfo": "",
+            "method": "table",
+            "name": "domain",
+            "product": "",
+            "version": ""
+          },
+          "state": "open|filtered"
+        }
+      ],
+      "status": "up"
+    }
+  ],
+  "limitations": [
+    "Service observations are not confirmed vulnerabilities.",
+    "Only explicit host/ports/port entries are listed; extraports are omitted.",
+    "This tool does not run scans, resolve names or fetch external XML resources.",
+    "Addresses and banners can be sensitive: review before sharing."
+  ],
+  "scanner": "synthetic",
+  "scanner_version": "unknown",
+  "schema_version": 1,
+  "source_sha256": "4eb06aa9e72f530a61f6aaba96c42131eabc559888547e64cb8b9b66c572d293",
+  "summary": {
+    "explicit_port_records": 4,
+    "hosts_in_xml": 2,
+    "open_port_records": 2
+  }
+}

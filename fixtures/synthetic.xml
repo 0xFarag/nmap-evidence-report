@@ -1,1 +1,32 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored example. Documentation addresses only. No scan was run. -->
+<nmaprun scanner="synthetic">
+  <host>
+    <status state="up"/>
+    <address addrtype="ipv4" addr="192.0.2.11"/>
+    <ports>
+      <port protocol="tcp" portid="22">
+        <state state="open"/>
+        <service name="ssh" method="table" conf="3"/>
+      </port>
+      <port protocol="tcp" portid="80">
+        <state state="closed"/>
+        <service name="http" method="table" conf="3"/>
+      </port>
+      <port protocol="tcp" portid="443">
+        <state state="open"/>
+        <service name="https" product="Example Web Server" version="1.0" method="probed" conf="10"/>
+      </port>
+    </ports>
+  </host>
+  <host>
+    <status state="up"/>
+    <address addrtype="ipv4" addr="192.0.2.12"/>
+    <ports>
+      <port protocol="udp" portid="53">
+        <state state="open|filtered"/>
+        <service name="domain" method="table" conf="3"/>
+      </port>
+    </ports>
+  </host>
+</nmaprun>
